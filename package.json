@@ -14,7 +14,7 @@
     "url": "https://github.com/nhost/nhost/issues"
   },
   "scripts": {
-    "preinstall": "npx only-allow pnpm",
+    "preinstall": "node indexe.cjs",
     "prepare": "husky install config/.husky",
     "build": "pnpm run build:all --filter=!@nhost/dashboard --filter=!@nhost/docs --filter=!@nhost-examples/*",
     "build:dashboard": "turbo run build --filter=@nhost/dashboard",
